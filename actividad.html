@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script/script.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="forma1">
+        <form>
+            <div class="mb-3">
+                <label for="" class="form-label">nombre</label>
+                <input type="text" id="cajanombre" class="form-control" >
+            </div>
+            <div class="mb-3">
+                <label for="" class="form-label">rut</label>
+                <input type="text" id="cajarut" class="form-control" >
+            </div>
+            <div class="mb-3">
+                <label for="" class="form-label">correo</label>
+                <input type="text" id="cajacorreo" class="form-control" >
+            </div>
+            <div class="mb-3">
+                <button type="button" onclick="agregar()">agregar</button>
+                <button type="button" onclick="ver()">ver</button>                
+            </div>
+            <div class="mb-3">
+                <input type="number" id="cajaid" placeholder="actualizar o eliminar id">
+                <button type="button" onclick="actualizar()">actualizar</button>
+                <button type="button" onclick="eliminar()">eliminar</button>
+                <button type="button" onclick="verventana()">ver en ventana</button>
+            </div>
+
+        
+            
+        </form>
+    </div>
+    
+</body>
+</html>
